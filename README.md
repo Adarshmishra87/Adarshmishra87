@@ -1,5 +1,3 @@
----
-
 # 👋 Hi, I’m Adarsh Mishra!
 
 Welcome to my GitHub profile! I'm a passionate developer who loves building cool projects and contributing to the tech community. I enjoy working with a variety of technologies and always look for opportunities to learn and grow.
