@@ -1,3 +1,5 @@
+![Profile views](https://komarev.com/ghpvc/?username=Adarshmishra87&label=Profile%20views&color=0e75b6&style=flat)
+
 # 👋 Hi, I’m Adarsh Mishra!
 
 Welcome to my GitHub profile! I'm a passionate developer who loves building cool projects and contributing to the tech community. I enjoy working with a variety of technologies and always look for opportunities to learn and grow.
