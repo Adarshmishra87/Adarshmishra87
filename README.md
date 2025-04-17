@@ -1,105 +1,107 @@
----
-
-# 👋 Hey there, I’m **Adarsh Mishra**  
+# 👋 Hey there, I’m Adarsh Mishra!  
 ![Profile views](https://komarev.com/ghpvc/?username=Adarshmishra87&label=Profile%20views&color=0e75b6&style=flat)
 
-Welcome to my GitHub!  
-I’m a passionate developer who loves turning ideas into reality through code. Whether it’s full-stack development or exploring the exciting world of AI/ML, I’m always learning and building.
+Welcome to my GitHub profile! I'm a passionate developer who loves turning ideas into reality through code. Whether it's full-stack development or diving into the world of AI/ML, I'm always exploring and learning something new.
 
 ---
 
 ## 🚀 About Me
 
-- 📍 **Location**: Uttar Pradesh, India  
-- 💻 **Currently Working On**:
-  - Full-stack web apps  
-  - Hands-on AI/ML projects  
-- 🎯 **Goals**:
-  - Contribute to impactful open-source projects  
-  - Collaborate and grow with the developer community  
+- 📍 **Location**: Prayagraj Uttar Pradesh, India  
+- 💻 **Currently Working On**:  
+   - Building full-stack web apps  
+   - Exploring AI/ML through hands-on projects  
+- 🎯 **Goals**:  
+   - Contribute to impactful open-source projects  
+   - Grow as a developer by collaborating and learning from the tech community  
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies & Tools
 
-### 💻 Languages  
+Here are some of the tools and technologies I work with:
+
+### 💻 Languages
 `Python` | `JavaScript` | `Java` | `Rust`
 
-### 🌐 Web Development  
+### 🌐 Web Development
 `HTML` | `CSS` | `React` | `Node.js` | `Express.js`
 
-### 🗄️ Databases  
+### 🗄️ Databases
 `MongoDB` | `MySQL`
 
-### ⚙️ Tools & Platforms  
+### ⚙️ Tools & Platforms
 `Git` | `Nginx`
 
 ---
 
 ## 📦 Featured Projects
 
+Check out some of my favorite repositories:
+
 ### 🔍 [Port-Sniffer](https://github.com/Adarshmishra87/Port-Sniffer)  
-Scan IP ranges to detect open ports – useful for diagnostics and security assessments.  
-🛠️ *Python, socket*
+Scan a range of ports on a target IP to see which are open or closed. Great for basic security and networking tests.  
+🛠️ **Tech Stack**: Python, socket
 
 ---
 
-### 🗣️ [Speech Assistant App](https://github.com/Adarshmishra87/Speech-Assistant-App)  
-Voice-activated app to set reminders, check weather, and more.  
-🛠️ *Python, SpeechRecognition, pyttsx3*
+### 🗣️ [Speech-Assistant-App](https://github.com/Adarshmishra87/Speech-Assistant-App)  
+A voice-activated assistant that can set reminders, check the weather, and answer your questions.  
+🛠️ **Tech Stack**: Python, SpeechRecognition, pyttsx3
 
 ---
 
-### 🏠 [Real Estate Price Prediction](https://github.com/Adarshmishra87/Real-Estate-Price-Prediction)  
-Predicts property prices using regression models.  
-🛠️ *Python, scikit-learn, Pandas, Matplotlib*
+### 🏡 [Real-Estate-Price-Prediction](https://github.com/Adarshmishra87/Real-Estate-Price-Prediction)  
+Predicts real estate prices using regression algorithms based on various features like location and size.  
+🛠️ **Tech Stack**: Python, scikit-learn, Pandas, Matplotlib
 
 ---
 
-### 🗂️ [Folder Creator](https://github.com/Adarshmishra87/folder-creator)  
-Automate the creation of folders/subfolders — great for organization.  
-🛠️ *Python*
+### 🗂️ [Folder-Creator](https://github.com/Adarshmishra87/folder-creator)  
+Easily create multiple folders and subfolders for organizing projects or managing files.  
+🛠️ **Tech Stack**: Python
 
 ---
 
-### ✂️ [Crop Image Tool](https://github.com/Adarshmishra87/Crop-Image-Tool)  
-Crop images using coordinates or preset ratios.  
-🛠️ *Python, OpenCV*
+### ✂️ [Crop-Image-Tool](https://github.com/Adarshmishra87/Crop-Image-Tool)  
+Crop images by selecting custom coordinates or using preset ratios, powered by OpenCV.  
+🛠️ **Tech Stack**: Python, OpenCV
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adarshmishra87&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Adarshmishra87&show_icons=true&theme=tokyonight" alt="Adarsh's GitHub stats" />
 </p>
 
 ---
 
-## 🔥 Streak Stats
+## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Adarshmishra87&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Adarshmishra87&theme=tokyonight&hide_border=false" alt="GitHub Streak"/>
 </p>
 
 ---
 
-## 📈 Most Used Languages
+## 📈 Top Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adarshmishra87&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adarshmishra87&layout=compact&theme=tokyonight" alt="Top Languages"/>
 </p>
 
 ---
 
-## 🤝 Let’s Connect!
+## 📫 Let’s Connect!
+
+Feel free to connect, collaborate, or just say hi:
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/adarshmishra87/)  
-- 📧 Email: [adarshmishra19711@gmail.com](mailto:adarshmishra19711@gmail.com)
+- 📧 Email: adarshmishra19711@gmail.com   
+
 
 ---
 
-> ✨ *"Code is like humor. When you have to explain it, it’s bad."* – Cory House
-
----
-
+> ✨ “Code is like humor. When you have to explain it, it’s bad.” – Cory House
+make this more appeling
