@@ -7,7 +7,7 @@ Welcome to my GitHub profile! I'm a passionate developer who loves turning ideas
 
 ## 🚀 About Me
 
-- 📍 **Location**: Uttar Pradesh, India  
+- 📍 **Location**: Prayagraj Uttar Pradesh, India  
 - 💻 **Currently Working On**:  
    - Building full-stack web apps  
    - Exploring AI/ML through hands-on projects  
