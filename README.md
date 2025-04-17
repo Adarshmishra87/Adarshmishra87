@@ -98,8 +98,8 @@ Crop images by selecting custom coordinates or using preset ratios, powered by O
 Feel free to connect, collaborate, or just say hi:
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/adarshmishra87/)  
-- 📧 Email: adarshmishra.dev@gmail.com *(update if different)*  
-- 🌐 [Portfolio Website](https://your-portfolio-link.com) *(optional)*
+- 📧 Email: adarshmishra19711@gmail.com   
+
 
 ---
 
