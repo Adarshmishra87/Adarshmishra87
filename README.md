@@ -1,51 +1,106 @@
+# 👋 Hey there, I’m Adarsh Mishra!  
 ![Profile views](https://komarev.com/ghpvc/?username=Adarshmishra87&label=Profile%20views&color=0e75b6&style=flat)
 
-# 👋 Hi, I’m Adarsh Mishra!
-
-Welcome to my GitHub profile! I'm a passionate developer who loves building cool projects and contributing to the tech community. I enjoy working with a variety of technologies and always look for opportunities to learn and grow.
+Welcome to my GitHub profile! I'm a passionate developer who loves turning ideas into reality through code. Whether it's full-stack development or diving into the world of AI/ML, I'm always exploring and learning something new.
 
 ---
 
 ## 🚀 About Me
 
-- 🌍 **Location**: UP, India
-- 👨‍💻 **Currently working on**: Building full-stack applications and exploring AI/ML technologies.
+- 📍 **Location**: Uttar Pradesh, India  
+- 💻 **Currently Working On**:  
+   - Building full-stack web apps  
+   - Exploring AI/ML through hands-on projects  
+- 🎯 **Goals**:  
+   - Contribute to impactful open-source projects  
+   - Grow as a developer by collaborating and learning from the tech community  
+
 ---
 
 ## 🛠️ Technologies & Tools
 
-I work with a wide range of technologies. Some of the tools I use most frequently include:
+Here are some of the tools and technologies I work with:
 
-- **Languages**: Python, JavaScript, Java, Rust
-- **Web Development**: HTML, CSS, React, Node.js, Express.js
-- **Databases**: MongoDB, MySQL
-- **Version Control**: Git
-- **Other Tools**: Nginx
+### 💻 Languages
+`Python` | `JavaScript` | `Java` | `Rust`
+
+### 🌐 Web Development
+`HTML` | `CSS` | `React` | `Node.js` | `Express.js`
+
+### 🗄️ Databases
+`MongoDB` | `MySQL`
+
+### ⚙️ Tools & Platforms
+`Git` | `Nginx`
+
+---
+
+## 📦 Featured Projects
+
+Check out some of my favorite repositories:
+
+### 🔍 [Port-Sniffer](https://github.com/Adarshmishra87/Port-Sniffer)  
+Scan a range of ports on a target IP to see which are open or closed. Great for basic security and networking tests.  
+🛠️ **Tech Stack**: Python, socket
 
 ---
 
-## 📦 Featured Repositories
-
-Here are some of my standout repositories:
-
-### 1. [**Port-Sniffer**](https://github.com/your-username/Port-Sniffer)  
-A simple Python script to scan a range of ports on a target IP address to check if they are open or closed. Useful for network diagnostics and security assessments.  
-🔧 **Tech Stack**: Python, socket  
-
-### 2. [**Speech-Assistant-App**](https://github.com/your-username/Speech-Assistant-App)  
-A voice-activated assistant application that performs tasks like setting reminders, checking the weather, and answering questions. Built with Python and speech recognition libraries.  
-🔧 **Tech Stack**: Python, SpeechRecognition, pyttsx3  
-
-### 3. [**Real-Estate-Price-Prediction**](https://github.com/your-username/Real-Estate-Price-Prediction)  
-A machine learning project that predicts real estate prices based on various features like location, size, and amenities using regression techniques.  
-🔧 **Tech Stack**: Python, scikit-learn, Pandas, Matplotlib  
-
-### 4. [**Folder-Creator**](https://github.com/your-username/folder-creator)  
-A simple script that automates the creation of multiple folders and subfolders based on user input. Great for organizing projects or file management tasks.  
-🔧 **Tech Stack**: Python  
-
-### 5. [**Crop-Image-Tool**](https://github.com/your-username/Crop-Image-Tool)  
-A tool to crop images by selecting custom coordinates or using predefined ratios. Built with Python and OpenCV for easy image manipulation.  
-🔧 **Tech Stack**: Python, OpenCV  
+### 🗣️ [Speech-Assistant-App](https://github.com/Adarshmishra87/Speech-Assistant-App)  
+A voice-activated assistant that can set reminders, check the weather, and answer your questions.  
+🛠️ **Tech Stack**: Python, SpeechRecognition, pyttsx3
 
 ---
+
+### 🏡 [Real-Estate-Price-Prediction](https://github.com/Adarshmishra87/Real-Estate-Price-Prediction)  
+Predicts real estate prices using regression algorithms based on various features like location and size.  
+🛠️ **Tech Stack**: Python, scikit-learn, Pandas, Matplotlib
+
+---
+
+### 🗂️ [Folder-Creator](https://github.com/Adarshmishra87/folder-creator)  
+Easily create multiple folders and subfolders for organizing projects or managing files.  
+🛠️ **Tech Stack**: Python
+
+---
+
+### ✂️ [Crop-Image-Tool](https://github.com/Adarshmishra87/Crop-Image-Tool)  
+Crop images by selecting custom coordinates or using preset ratios, powered by OpenCV.  
+🛠️ **Tech Stack**: Python, OpenCV
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Adarshmishra87&show_icons=true&theme=tokyonight" alt="Adarsh's GitHub stats" />
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Adarshmishra87&theme=tokyonight&hide_border=false" alt="GitHub Streak"/>
+</p>
+
+---
+
+## 📈 Top Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adarshmishra87&layout=compact&theme=tokyonight" alt="Top Languages"/>
+</p>
+
+---
+
+## 📫 Let’s Connect!
+
+Feel free to connect, collaborate, or just say hi:
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/adarshmishra87/)  
+- 📧 Email: adarshmishra.dev@gmail.com *(update if different)*  
+- 🌐 [Portfolio Website](https://your-portfolio-link.com) *(optional)*
+
+---
+
+> ✨ “Code is like humor. When you have to explain it, it’s bad.” – Cory House
