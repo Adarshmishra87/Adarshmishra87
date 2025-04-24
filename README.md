@@ -104,4 +104,3 @@ Feel free to connect, collaborate, or just say hi:
 ---
 
 > ✨ “Code is like humor. When you have to explain it, it’s bad.” – Cory House
-make this more appeling
