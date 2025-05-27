@@ -100,7 +100,6 @@ Feel free to connect, collaborate, or just say hi:
 - 💼 [LinkedIn](https://www.linkedin.com/in/adarshmishra87/)  
 - 📧 Email: adarshmishra19711@gmail.com   
 
-
 ---
 
 > ✨ “Code is like humor. When you have to explain it, it’s bad.” – Cory House
