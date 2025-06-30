@@ -69,21 +69,6 @@ Crop images by selecting custom coordinates or using preset ratios, powered by O
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adarshmishra87&show_icons=true&theme=tokyonight" alt="Adarsh's GitHub stats" />
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Adarshmishra87&theme=tokyonight&hide_border=false" alt="GitHub Streak"/>
-</p>
-
----
 
 ## 📈 Top Languages
 
