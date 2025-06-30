@@ -1,77 +1,36 @@
-# 👋 Hey there, I’m Adarsh Mishra!  
+# 👋 Yo, I’m Adarsh Mishra  
 ![Profile views](https://komarev.com/ghpvc/?username=Adarshmishra87&label=Profile%20views&color=0e75b6&style=flat)
 
-🎮 Code. Build. Repeat.
-Full-stack dev | ML Explorer | Gamer at heart
-Always leveling up with new tech & big ideas 🚀
----
-
-## 🚀 About Me
-
-- 📍 **Location**: Prayagraj Uttar Pradesh, India  
-- 💻 **Currently Working On**:  
-   - Building full-stack web apps  
-   - Exploring AI/ML through hands-on projects  
-- 🎯 **Goals**:  
-   - Contribute to impactful open-source projects  
-   - Grow as a developer by collaborating and learning from the tech community  
+## 🎮 Code | Build | Frag  
+Full-stack dev ⚙️ | ML explorer 🤖 | Gamer at heart 🎮  
+Grinding through code like it’s a boss fight 🕹️
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🔧 Tech Stack
 
-Here are some of the tools and technologies I work with:
-
-### 💻 Languages
-`Python` | `JavaScript` | `Java` | `Rust`
-
-### 🌐 Web Development
-`HTML` | `CSS` | `React` | `Node.js` | `Express.js`
-
-### 🗄️ Databases
-`MongoDB` | `MySQL`
-
-### ⚙️ Tools & Platforms
-`Git` | `Nginx`
+**Languages:** `Python` | `JS` | `Java` | `Rust`  
+**Web:** `React` | `Node.js` | `Express` | `HTML` | `CSS`  
+**DBs:** `MongoDB` | `MySQL`  
+**Tools:** `Git` | `Nginx`
 
 ---
 
-## 📦 Featured Projects
+## 🔥 Projects I Main
 
-Check out some of my favorite repositories:
+- 🛡️ [**Fast and Reliable Malware Detection**](https://github.com/Adarshmishra87/Fast-and-Reliable-Malware-Detection-Using-KNN)  
+  Built a smart malware detector using KNN — lightweight, fast, and surprisingly accurate.  
+  🛠️ `Python`, `Scikit-learn`, `PE header features`, `URL analysis`
 
-### 🔍 [Port-Sniffer](https://github.com/Adarshmishra87/Port-Sniffer)  
-Scan a range of ports on a target IP to see which are open or closed. Great for basic security and networking tests.  
-🛠️ **Tech Stack**: Python, socket
-
----
-
-### 🗣️ [Speech-Assistant-App](https://github.com/Adarshmishra87/Speech-Assistant-App)  
-A voice-activated assistant that can set reminders, check the weather, and answer your questions.  
-🛠️ **Tech Stack**: Python, SpeechRecognition, pyttsx3
+- 🎯 [**Port-Sniffer**](https://github.com/Adarshmishra87/Port-Sniffer) — Simple port scanner.  
+- 🧠 [**Speech Assistant App**](https://github.com/Adarshmishra87/Speech-Assistant-App) — Voice commands FTW.  
+- 🏘️ [**Real Estate Prediction**](https://github.com/Adarshmishra87/Real-Estate-Price-Prediction) — Predict house prices smartly.  
+- 🗃️ [**Folder Creator**](https://github.com/Adarshmishra87/folder-creator) — Batch folder creation tool.  
+- ✂️ [**Crop Image Tool**](https://github.com/Adarshmishra87/Crop-Image-Tool) — Cut it like a pro (with OpenCV).
 
 ---
 
-### 🏡 [Real-Estate-Price-Prediction](https://github.com/Adarshmishra87/Real-Estate-Price-Prediction)  
-Predicts real estate prices using regression algorithms based on various features like location and size.  
-🛠️ **Tech Stack**: Python, scikit-learn, Pandas, Matplotlib
-
----
-
-### 🗂️ [Folder-Creator](https://github.com/Adarshmishra87/folder-creator)  
-Easily create multiple folders and subfolders for organizing projects or managing files.  
-🛠️ **Tech Stack**: Python
-
----
-
-### ✂️ [Crop-Image-Tool](https://github.com/Adarshmishra87/Crop-Image-Tool)  
-Crop images by selecting custom coordinates or using preset ratios, powered by OpenCV.  
-🛠️ **Tech Stack**: Python, OpenCV
-
----
-
-
-## 📈 Top Languages
+## 📊 Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adarshmishra87&layout=compact&theme=tokyonight" alt="Top Languages"/>
@@ -79,13 +38,11 @@ Crop images by selecting custom coordinates or using preset ratios, powered by O
 
 ---
 
-## 📫 Let’s Connect!
-
-Feel free to connect, collaborate, or just say hi:
+## 🕹️ Hit Me Up
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/adarshmishra87/)  
-- 📧 Email: adarshmishra19711@gmail.com   
+- 📧 `adarshmishra19711@gmail.com`
 
 ---
 
-> ✨ “Code is like humor. When you have to explain it, it’s bad.” – Cory House
+> 🧩 _“Code hard, game harder.”_
