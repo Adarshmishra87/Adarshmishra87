@@ -1,29 +1,19 @@
-<h1 align="center">🎮 Adarsh Mishra</h1>
-<p align="center">
-  Full-stack Dev ⚙️ | ML & Security 🧠 | Gamer 🕹️  
-  <br>
-  <img src="https://komarev.com/ghpvc/?username=Adarshmishra87&label=Views&color=0e75b6&style=flat" />
-</p>
+### 👋 Hi, I’m Adarsh Mishra  
+Full-stack dev ⚙️ | ML + Cybersecurity 🧠 | Gamer 🎮  
 
 ---
 
-### ⚙️ Tech  
-`Python` • `JavaScript` • `React` • `Node.js` • `MongoDB`
+### 🔧 Tech  
+`Python` • `JS` • `React` • `Node` • `MongoDB`
 
 ---
 
-### 🔥 Projects  
-- [🛡️ Malware Detection (KNN)](https://github.com/Adarshmishra87/Fast-and-Reliable-Malware-Detection-Using-KNN)  
-- [🎯 Port-Sniffer](https://github.com/Adarshmishra87/Port-Sniffer)  
-- [🧠 Speech Assistant](https://github.com/Adarshmishra87/Speech-Assistant-App)
+### 🚀 Projects  
+[🛡️ Malware Detection](https://github.com/Adarshmishra87/Fast-and-Reliable-Malware-Detection-Using-KNN)  
+[🎯 Port Sniffer](https://github.com/Adarshmishra87/Port-Sniffer)  
+[🧠 Speech Assistant](https://github.com/Adarshmishra87/Speech-Assistant-App)
 
 ---
 
-### 📬 Contact  
-[LinkedIn](https://www.linkedin.com/in/adarshmishra87/) • adarshmishra19711@gmail.com
-
----
-
-<p align="center">
-  🧩 <em>Code hard, game harder.</em>
-</p>
+📫 [LinkedIn](https://www.linkedin.com/in/adarshmishra87/) • adarshmishra19711@gmail.com  
+🧩 _Code hard, game harder._
