@@ -1,8 +1,9 @@
 # 👋 Hey there, I’m Adarsh Mishra!  
 ![Profile views](https://komarev.com/ghpvc/?username=Adarshmishra87&label=Profile%20views&color=0e75b6&style=flat)
 
-Welcome to my GitHub profile! I'm a passionate developer who loves turning ideas into reality through code. Whether it's full-stack development or diving into the world of AI/ML, I'm always exploring and learning something new.
-
+🎮 Code. Build. Repeat.
+Full-stack dev | ML Explorer | Gamer at heart
+Always leveling up with new tech & big ideas 🚀
 ---
 
 ## 🚀 About Me
