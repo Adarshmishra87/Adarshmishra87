@@ -11,7 +11,7 @@
 <p>
   <a href="https://adarshmishra87.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-3776AB?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/adarsh-mishra-4b5792319"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://drive.google.com/file/d/1M5w4d7nL1vm0nGSZAskN84Kf7OT5K7l1/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-003B57?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
+  <a href="https://drive.google.com/file/d/1IZlU_C2vX25NcxvuVSXY-voYZg9czX6l/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-003B57?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=Adarshmishra87&label=Profile%20Views&color=3776AB&style=for-the-badge" />
 </p>
 
